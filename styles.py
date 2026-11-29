@@ -880,7 +880,7 @@ CS_PREP_CSS = """
     color: #263E49;
 }
 
-/* Unattempted cards */
+/* Answer review cards — all statuses */
 [class*="st-key-cs_review_unattempted_"] {
     padding: 17px 20px;
     margin: 10px 0 16px;
@@ -888,6 +888,27 @@ CS_PREP_CSS = """
     border: 1px solid #CDD7DC;
     border-left: 4px solid #718B99;
     border-radius: 0px;
+}
+/* CORRECT — Green */
+[class*="st-key-cs_review_correct_"] {
+    padding: 17px 20px;
+    margin: 10px 0 16px;
+    background: #E5F2E8;
+    border: 1px solid #B9D8C0;
+    border-left: 4px solid #398451;
+    border-radius: 0px;
+    color: #245C35;
+}
+
+/* INCORRECT — Red */
+[class*="st-key-cs_review_incorrect_"] {
+    padding: 17px 20px;
+    margin: 10px 0 16px;
+    background: #F6E7E5;
+    border: 1px solid #E3BFBA;
+    border-left: 4px solid #B94A48;
+    border-radius: 0px;
+    color: #873B38;
 }
 """
 
